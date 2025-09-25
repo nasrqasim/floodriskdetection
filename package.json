@@ -1,0 +1,20 @@
+{
+  "name": "a-simple-early-warning-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node backend/server.js",
+    "start:backend": "node backend/server.js",
+    "start:dev": "cd backend && nodemon server.js"
+  },
+  "dependencies": {
+    "concurrently": "^7.0.0",
+    "cors": "^2.8.5",
+    "csv-parse": "^6.1.0",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "mongoose": "^8.18.1",
+    "node-fetch": "^3.3.2",
+    "web-push": "^3.6.7"
+  }
+}
